@@ -1,0 +1,6 @@
+numpy>=1.24          # tested 2.5.4
+opencv-python>=4.8   # tested 5.0.0.93
+scipy>=1.10          # tested 1.18.1
+scikit-image>=0.21   # tested 0.26.0
+matplotlib>=3.7      # tested 3.11.2 (result viewer)
+psutil>=5.9          # optional, lowers the process priority; tested 7.2.2
