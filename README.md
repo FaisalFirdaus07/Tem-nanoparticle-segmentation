@@ -24,6 +24,24 @@ On the 136 annotated images of the course dataset:
 The metric functions use the same definitions as the evaluation script supplied with the course,
 and both give identical values on this dataset.
 
+The outputs of that final run are in [`results_final/`](results_final):
+[`metrics.csv`](results_final/metrics.csv) (scores for each image),
+[`summary.txt`](results_final/summary.txt) (means and the parameters used) and the 136 predicted
+masks in `results_final/masks/`. The full-size overlays are not included because they contain the
+course images; three examples are:
+
+| Best (DICE 0.937) | Median (DICE 0.690) | Worst (DICE 0.000) |
+|---|---|---|
+| ![TEM_RAW_069_1](results_final/examples/TEM_RAW_069_1.jpg) | ![TEM_RAW_036_4](results_final/examples/TEM_RAW_036_4.jpg) | ![TEM_RAW_086_4](results_final/examples/TEM_RAW_086_4.jpg) |
+
+Orange is the prediction and blue the ground truth. More figures from the report:
+
+- [Pipeline steps on one image](docs/figures/fig04_pipeline.png)
+- [DICE across development versions](docs/figures/fig07_history.png)
+- [Distribution of the scores](docs/figures/fig08_distributions.png)
+- [Scores for each source image](docs/figures/fig09_per_source.png)
+- [Typical results](docs/figures/fig11_examples.png) and [failure cases](docs/figures/fig12_failures.png)
+
 ## Quick start
 
 ```
@@ -111,6 +129,8 @@ of settings covers both small and large particles.
 | `segment_nanoparticles.py` | Segmentation, metrics, saving and the result viewer |
 | `dev/` | Scripts used to design and tune the pipeline |
 | `tests/` | Unit and end-to-end tests on synthetic images |
+| `results_final/` | Metrics, summary and predicted masks of the final run, plus three example overlays |
+| `docs/figures/` | Figures from the project report |
 | `docs/Nanoparticle_Segmentation_Presentation.pptx` | Project slides (14 slides + 2 backup, with speaker notes) |
 | `.github/workflows/ci.yml` | Continuous integration: lint and tests on every push |
 | `requirements.txt` | Runtime dependencies (minimum and tested versions) |
