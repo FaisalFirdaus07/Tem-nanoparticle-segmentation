@@ -1,0 +1,4 @@
+# Test and lint tools (CI installs these on top of requirements.txt)
+-r requirements.txt
+pytest>=8.0
+ruff>=0.6

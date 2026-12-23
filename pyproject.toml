@@ -1,0 +1,13 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+# Pyflakes (undefined names, unused imports) and syntax errors only.
+# E402 is not checked on purpose: segment_nanoparticles.py sets the thread-count
+# environment variables before NumPy and OpenCV are imported.
+select = ["F", "E9"]

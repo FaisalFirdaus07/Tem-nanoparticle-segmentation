@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Course dataset (not redistributed): put it next to the script to run it locally
+images/
+masks/
+overlay/
+TEST/
+GT/
+Masks/
+
+# Outputs of segment_nanoparticles.py and the developer scripts
+results/
+results_*/
+run*/
+dev/out/
+M2_ImgProcessing_results_*.png
+
+# Course material and documents kept outside the repository
+M2_ImgProcessing_dataset_Eval.py
+report/
+presentation/
+ppt_reference/
+*.docx
+*.pptx
+*.pdf
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and local settings: never commit
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+credentials*.json
+secrets*.json
+token*.json
