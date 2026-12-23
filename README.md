@@ -124,20 +124,41 @@ of settings covers both small and large particles.
 9. Clipped particles: anything touching the image border or the scale bar is dropped.
 10. Scoring: DICE, IoU and Hausdorff distance.
 
-## Repository layout
+## Repository structure
 
-| Path | Content |
-|---|---|
-| `segment_nanoparticles.py` | Segmentation, metrics, saving and the result viewer |
-| `dev/` | Scripts used to design and tune the pipeline |
-| `tests/` | Unit and end-to-end tests on synthetic images |
-| `results_final/` | Metrics, summary and predicted masks of the final run, plus three example overlays |
-| `docs/pipeline.jpg` | Diagram of the ten pipeline steps |
-| `docs/figures/` | Figures from the project report |
-| `docs/Nanoparticle_Segmentation_Presentation.pptx` | Project slides (14 slides + 2 backup, with speaker notes) |
-| `.github/workflows/ci.yml` | Continuous integration: lint and tests on every push |
-| `requirements.txt` | Runtime dependencies (minimum and tested versions) |
-| `requirements-dev.txt` | Runtime dependencies plus pytest and ruff |
+```
+Tem-nanoparticle-segmentation/
+├── segment_nanoparticles.py     segmentation, metrics, saving and the result viewer
+├── requirements.txt             runtime dependencies (minimum and tested versions)
+├── requirements-dev.txt         runtime dependencies plus pytest and ruff
+├── pyproject.toml               pytest and ruff settings
+├── dev/                         scripts used to design and tune the pipeline
+│   ├── analyze_dataset.py
+│   ├── check_overlay_text.py
+│   ├── dev_eval.py
+│   ├── filter_explore.py
+│   ├── object_analysis.py
+│   ├── param_sweep.py
+│   ├── refine_experiment.py
+│   └── scale_experiment.py
+├── tests/                       tests on synthetic images (no course data needed)
+│   ├── conftest.py
+│   ├── test_metrics.py
+│   └── test_pipeline.py
+├── results_final/               output of the final run on the 136 course images
+│   ├── metrics.csv              DICE, IoU and Hausdorff distance for each image
+│   ├── summary.txt              means, medians and the parameters used
+│   ├── masks/                   the 136 predicted masks
+│   └── examples/                best, median and worst overlays
+├── docs/
+│   ├── pipeline.jpg             diagram of the ten pipeline steps
+│   ├── Nanoparticle_Segmentation_Presentation.pptx
+│   │                            project slides (15 + 2 backup, with speaker notes)
+│   └── figures/                 figures from the project report
+└── .github/workflows/ci.yml     lint and tests on every push
+```
+
+The course dataset (`images/`, `masks/`) is not part of the repository; see "Data layout" above.
 
 ## Developer scripts
 
