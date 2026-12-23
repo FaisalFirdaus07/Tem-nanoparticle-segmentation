@@ -111,6 +111,7 @@ of settings covers both small and large particles.
 | `segment_nanoparticles.py` | Segmentation, metrics, saving and the result viewer |
 | `dev/` | Scripts used to design and tune the pipeline |
 | `tests/` | Unit and end-to-end tests on synthetic images |
+| `docs/Nanoparticle_Segmentation_Presentation.pptx` | Project slides (14 slides + 2 backup, with speaker notes) |
 | `.github/workflows/ci.yml` | Continuous integration: lint and tests on every push |
 | `requirements.txt` | Runtime dependencies (minimum and tested versions) |
 | `requirements-dev.txt` | Runtime dependencies plus pytest and ruff |

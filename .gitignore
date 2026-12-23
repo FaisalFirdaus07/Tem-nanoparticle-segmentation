@@ -33,6 +33,8 @@ ppt_reference/
 *.docx
 *.pptx
 *.pdf
+# ...except the project slides
+!docs/Nanoparticle_Segmentation_Presentation.pptx
 
 # Editors and operating systems
 .vscode/
