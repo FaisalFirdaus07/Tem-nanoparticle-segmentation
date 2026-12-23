@@ -104,6 +104,8 @@ python segment_nanoparticles.py --images TEST/TEM39 --masks GT/TEM39 --out resul
 
 ## Method
 
+![Segmentation pipeline: input image, ten processing steps in six stages, output mask](docs/pipeline.jpg)
+
 Below, `D` is the particle diameter measured on each image. Geometric parameters are given
 relative to `D`, and thresholds are given in units of the measured background noise, so one set
 of settings covers both small and large particles.
@@ -130,6 +132,7 @@ of settings covers both small and large particles.
 | `dev/` | Scripts used to design and tune the pipeline |
 | `tests/` | Unit and end-to-end tests on synthetic images |
 | `results_final/` | Metrics, summary and predicted masks of the final run, plus three example overlays |
+| `docs/pipeline.jpg` | Diagram of the ten pipeline steps |
 | `docs/figures/` | Figures from the project report |
 | `docs/Nanoparticle_Segmentation_Presentation.pptx` | Project slides (14 slides + 2 backup, with speaker notes) |
 | `.github/workflows/ci.yml` | Continuous integration: lint and tests on every push |
