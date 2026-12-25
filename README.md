@@ -15,11 +15,14 @@ against the ground-truth masks with DICE, IoU and the Hausdorff distance.
 
 On the 136 annotated images of the course dataset:
 
-| Metric | Mean | Median |
-|---|---|---|
-| DICE | 0.658 | 0.685 |
-| IoU | 0.521 | 0.521 |
-| Hausdorff distance (px) | 187.6 | 157.4 |
+| Metric | Mean | Median | Best |
+|---|---|---|---|
+| DICE | 0.658 | 0.685 | 0.937 |
+| IoU | 0.521 | 0.521 | 0.881 |
+| Hausdorff distance (px) | 187.6 | 157.4 | 12.1 |
+
+Best is the best single-image score for each metric (highest DICE and IoU, lowest Hausdorff
+distance), so the values do not all come from the same image.
 
 The metric functions use the same definitions as the evaluation script supplied with the course,
 and both give identical values on this dataset.
