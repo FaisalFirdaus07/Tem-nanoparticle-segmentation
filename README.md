@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/FaisalFirdaus07/Tem-nanoparticle-segmentation/actions/workflows/ci.yml/badge.svg)](https://github.com/FaisalFirdaus07/Tem-nanoparticle-segmentation/actions/workflows/ci.yml)
 
-> **Group project.** This was built by a team of four students for the image-processing course
+> **Group project.** This was built by a team of two students for the image-processing course
 > of a Master 2 (M2) programme, in November 2026. The course dataset belongs to the course and is
 > not included here.
 
